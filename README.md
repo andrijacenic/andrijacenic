@@ -19,7 +19,3 @@ I'm a software developer in Niš, Serbia, with a frontend focus and a full-stack
   <a href="mailto:andrija.cenic.elfak@gmail.com"><img src="https://img.shields.io/badge/Email-andrija.cenic.elfak@gmail.com-3f6cc0?style=flat-square&labelColor=0c1216" alt="Email"></a>
   <a href="https://ko-fi.com/O0R12BXCKX"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-c9b56a?style=flat-square&labelColor=0c1216&logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a>
 </p>
-
-<p align="center">
-  <sub>The full CV, with more detail, lives at <a href="https://cv.andrijacenic.org">cv.andrijacenic.org</a>.</sub>
-</p>
